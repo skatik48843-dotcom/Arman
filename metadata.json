@@ -1,0 +1,6 @@
+{
+  "name": "Carrom Pool Shot Assistant",
+  "description": "Precision shot geometry calculator, trajectory predictor, screen analyzer, and low-latency floating assistant overlay designed for Carrom Pool by Miniclip.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Carrom Pool Shot Assistant</string>
+    <string name="target_game_badge">Designed exclusively for Carrom Pool by Miniclip</string>
+    <string name="compliance_notice">Uses supported screen analysis and manual board setup only. Does not modify Carrom Pool or bypass game security.</string>
+
+    <!-- Navigation -->
+    <string name="nav_board_lab">Shot Lab</string>
+    <string name="nav_screen_scan">Screen Scan</string>
+    <string name="nav_overlay_hub">Floating HUD</string>
+
+    <!-- Actions -->
+    <string name="action_one_tap_analyze">One-Tap Shot Analysis</string>
+    <string name="action_simulate_shot">Simulate Shot</string>
+    <string name="action_import_screenshot">Analyze Screenshot</string>
+    <string name="action_start_overlay">Launch Floating Panel</string>
+    <string name="action_stop_overlay">Stop Floating Panel</string>
+    <string name="action_grant_overlay">Grant Overlay Permission</string>
+    <string name="action_enable_screen_capture">Enable Screen Capture</string>
+    <string name="action_reset_board">Reset Formation</string>
+
+    <!-- Overlay Notification -->
+    <string name="overlay_channel_name">Floating Shot Assistant</string>
+    <string name="overlay_channel_desc">Keeps the draggable Carrom Pool shot assistant panel active over games.</string>
+    <string name="overlay_notif_title">Carrom Pool Shot Assistant Active</string>
+    <string name="overlay_notif_text">Draggable floating HUD ready. Tap to return or adjust overlay settings.</string>
+    <string name="overlay_notif_stop">Stop</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_hero_banner">Carrom Pool precision trajectory preview</string>
+    <string name="cd_carrom_board">Interactive Carrom Pool analysis board</string>
+    <string name="cd_overlay_settings">Floating overlay settings</string>
+</resources>
